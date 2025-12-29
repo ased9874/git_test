@@ -1,1 +1,11 @@
 # 두번째 깃 저장해보자
+
+# 굳이 같은 파일은 매일 커밋 안해도 되니까 기록해야 하는 파일을 git add 로 고르고
+# git commit으로 기록 명령(버전생성이라고도 함)
+
+# 작업 폴더 -(git add)-> # staging area(임시저장공간) #-(git commit)-> #repository(저장소)
+
+# 여러 파일 스테이징하기 : git add 파일1 파일2 ..
+# 전체 파일 스테이징하기 : git add .
+# 상태창 열기 : git status
+# commit 내역 조회 : git log --all --oneline
