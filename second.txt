@@ -13,3 +13,6 @@
 #최근 commit과 현재 파일 차이점 보기 : git difftool
 #현재 파일 vs 특정커밋 차이점 보기 : git difftool 커밋아이디
 #특정 커밋 vs 특정커밋 차이점 보기 : git difftool 커밋아이디1 커밋아이디2
+
+#복사본 만들기(브랜치 생성) : git branch 브랜치명
+#브랜치로 이동 : git switch 브랜치명
